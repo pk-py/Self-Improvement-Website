@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "289537355191",
+    "project_id": "evolvedself-app",
+    "storage_bucket": "evolvedself-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289537355191:android:44f8da5c718f97da4c4c32",
+        "android_client_info": {
+          "package_name": "com.evolvedself.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "289537355191-a4ci9f4sc8lesun9gql5lj40b90pi0re.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsM-PdX8e_wEZFWwAP6k45mTqosiBo1l0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "289537355191-a4ci9f4sc8lesun9gql5lj40b90pi0re.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

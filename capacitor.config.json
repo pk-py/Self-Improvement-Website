@@ -1,0 +1,12 @@
+{
+  "appId": "com.evolvedself.app",
+  "appName": "EvolvedSelf",
+  "webDir": "dist",
+  "plugins": {
+    "GoogleAuth": {
+      "scopes": ["profile", "email"],
+      "serverClientId": "289537355191-a4ci9f4sc8lesun9gql5lj40b90pi0re.apps.googleusercontent.com",
+      "forceCodeForRefreshToken": true
+    }
+  }
+}

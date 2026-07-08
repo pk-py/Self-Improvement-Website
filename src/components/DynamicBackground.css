@@ -1,0 +1,58 @@
+.dynamic-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+  overflow: hidden;
+  background-color: #0b1120;
+  pointer-events: none;
+}
+
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.85;
+  transition: background 3s ease-in-out;
+  animation: floatOrb 25s infinite ease-in-out alternate;
+}
+
+.orb-1 {
+  width: 50vw;
+  max-width: 600px;
+  height: 50vw;
+  max-height: 600px;
+  top: -10%;
+  left: -10%;
+  animation-delay: -5s;
+}
+
+.orb-2 {
+  width: 45vw;
+  max-width: 500px;
+  height: 45vw;
+  max-height: 500px;
+  bottom: -10%;
+  right: -10%;
+}
+
+.bg-wavy-lines {
+  position: absolute;
+  inset: -50%;
+  width: 200%;
+  height: 200%;
+  animation: panWavy 180s linear infinite;
+}
+
+@keyframes floatOrb {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(10%, 5%) scale(1.1); }
+  100% { transform: translate(-5%, -10%) scale(0.9); }
+}
+
+@keyframes panWavy {
+  0% { transform: translateY(0) translateX(0); }
+  100% { transform: translateY(-600px) translateX(-600px); }
+}

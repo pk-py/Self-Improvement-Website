@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EvolvedSelf</string>
+    <string name="title_activity_main">EvolvedSelf</string>
+    <string name="package_name">com.evolvedself.app</string>
+    <string name="custom_url_scheme">com.evolvedself.app</string>
+    <string name="server_client_id">289537355191-a4ci9f4sc8lesun9gql5lj40b90pi0re.apps.googleusercontent.com</string>
+</resources>
